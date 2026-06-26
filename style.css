@@ -375,13 +375,16 @@ h3 {
 .product-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
 .product-card {
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
   min-height: 180px;
   padding: 1.15rem;
 }
@@ -419,6 +422,11 @@ h3 {
   box-shadow: var(--shadow);
   transform: translateY(-2px);
   transition: 180ms ease;
+}
+
+.product-card-action {
+  margin-top: auto;
+  width: 100%;
 }
 
 .product-status-section {
@@ -509,7 +517,7 @@ h3 {
 
 @media (max-width: 1040px) {
   .product-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -589,5 +597,101 @@ h3 {
   .site-footer {
     align-items: flex-start;
     flex-direction: column;
+  }
+}
+
+.page-hero {
+  padding: clamp(3rem, 7vw, 6rem) clamp(1rem, 4vw, 3rem) clamp(2rem, 5vw, 4rem);
+}
+
+.page-hero-inner {
+  margin: 0 auto;
+  max-width: 980px;
+  width: 100%;
+}
+
+.product-page-hero {
+  background:
+    linear-gradient(135deg, rgba(15, 118, 110, 0.12), rgba(255, 255, 255, 0.88)),
+    var(--panel);
+  border-bottom: 1px solid var(--line);
+}
+
+.content-section {
+  padding-top: clamp(2.5rem, 6vw, 4.5rem);
+}
+
+.info-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.info-card,
+.content-card,
+.policy-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 12px 34px rgba(15, 118, 110, 0.07);
+  padding: clamp(1rem, 3vw, 1.35rem);
+}
+
+.info-card p,
+.content-card p,
+.policy-card p,
+.policy-card li {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.split-section {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 0.9fr 1.1fr;
+}
+
+.compact-actions {
+  margin-top: 1rem;
+}
+
+.policy-page {
+  padding: clamp(2rem, 6vw, 4rem) clamp(1rem, 4vw, 3rem);
+}
+
+.policy-card {
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+.policy-card h1 {
+  font-size: clamp(2.4rem, 6vw, 4.8rem);
+  line-height: 0.95;
+}
+
+.policy-card h2 {
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  margin-top: 2rem;
+}
+
+.policy-card h3 {
+  margin-top: 1.4rem;
+}
+
+.policy-card a {
+  color: var(--accent-dark);
+  font-weight: 800;
+}
+
+@media (max-width: 1040px) {
+  .info-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .info-grid,
+  .split-section {
+    grid-template-columns: 1fr;
   }
 }
