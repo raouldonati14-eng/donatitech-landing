@@ -37,30 +37,32 @@
           <li>Open a Google Doc.</li>
           <li>Open the Student Reader add-on.</li>
           <li>Choose Open Reader.</li>
-          <li>Use the sidebar to choose what to read: entire document, cursor, selected text, or current paragraph.</li>
-          <li>Choose a language and voice.</li>
-          <li>Select a reading speed.</li>
-          <li>Click Stop Reading when finished.</li>
+          <li>Choose a source: selected text, current paragraph, Read From Cursor, or Entire Document.</li>
+          <li>Load the source into the reader text area.</li>
+          <li>Refresh the voice list if needed, then choose and test an available voice.</li>
+          <li>Set the reading speed, sentence highlighting, optional word highlighting, and reader font size.</li>
+          <li>Choose Read Aloud.</li>
+          <li>Use Pause, Resume, Replay, or Stop as needed.</li>
+          <li>Preview the reader text or open the Reader Workspace for a larger reading view.</li>
         </ol>
 
         <h2>Voice Support</h2>
-        <p>Student Reader uses voices installed or available in the user's browser. Supported language filters are English, Spanish, Chinese, Italian, and French.</p>
-        <p>If no voice appears for a selected language, try another device, another Chrome profile, or ask your school technology team whether additional system voices can be enabled.</p>
+        <p>Student Reader lists voices made available by the browser and operating system. Voice availability varies by device, browser profile, operating system, and school-managed settings.</p>
+        <p>If the expected voice does not appear, refresh the voice list, reopen the sidebar, reload the Google Doc, check browser audio, or try another installed voice.</p>
 
-        <h2>Microsoft Zira</h2>
-        <p>On many Windows devices, Student Reader will prefer Microsoft Zira for English reading when available.</p>
-
-        <h2>Does Student Reader Translate Text?</h2>
-        <p>No. Student Reader does not translate text yet. It reads existing document text aloud using the selected language voice.</p>
+        <h2>Reading Sources</h2>
+        <p>Read From Cursor reads the current paragraph containing the cursor. Entire Document reads the document body. Student Reader reads document text but does not edit the source document.</p>
 
         <h2>Privacy</h2>
-        <p>Student Reader does not send document text to DonatiTech servers or external text-to-speech services in this MVP. Speech is generated locally in the browser sidebar.</p>
+        <p>Student Reader does not send document text to DonatiTech servers or external text-to-speech services. Speech is generated locally in the browser. The add-on does not use AI, translation services, analytics, advertising, or telemetry.</p>
 
         <h2>Troubleshooting</h2>
         <h3>I do not hear audio</h3>
         <ul>
           <li>Click Test Voice.</li>
+          <li>Refresh the voice list.</li>
           <li>Try a different voice.</li>
+          <li>Reopen the sidebar or reload the Google Doc.</li>
           <li>Check the device volume.</li>
           <li>Check Chrome audio permissions.</li>
           <li>Ask your school technology team whether browser speech voices are blocked.</li>
@@ -72,14 +74,22 @@
         <h3>Read Selected Text does not work</h3>
         <p>Select text in the Google Doc first, then choose Read Selected Text.</p>
 
-        <h3>A language has no voices</h3>
-        <p>Voice availability depends on the device and browser profile. Student Reader can only list voices the browser exposes.</p>
+        <h3>An expected voice is missing</h3>
+        <p>Voice availability depends on the device and browser profile. Student Reader can only list voices exposed by the browser and operating system.</p>
 
         <h2>Contact Support</h2>
         <p>For help, email <a href="mailto:support@donatitech.org">support@donatitech.org</a>.</p>
       </article>
     </main>
 
-    <footer class="site-footer"><p>Copyright © 2026 DonatiTech</p><a href="/student-reader/">Student Reader</a></footer>
+    <footer class="site-footer">
+      <p>Copyright &copy; 2026 DonatiTech</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/support/">Support</a>
+        <a href="/draft-opt-out/">Draft Tester Opt-Out</a>
+      </nav>
+    </footer>
   </body>
 </html>

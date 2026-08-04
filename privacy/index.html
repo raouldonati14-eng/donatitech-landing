@@ -37,11 +37,11 @@
         <p>Student Reader for Google Docs is designed to help students read Google Docs aloud using local browser speech synthesis. The add-on is built for classroom reading support, accessibility, and student literacy.</p>
 
         <h2>Information the Add-on Accesses</h2>
-        <p>Student Reader may access text from the currently open Google Doc when a user chooses a reading action, such as Read Entire Document, Read From Cursor, Read Selected Text, or Read Current Paragraph.</p>
-        <p>Student Reader uses Google Apps Script DocumentApp APIs to access document text only for the purpose of reading that text aloud or placing it into the sidebar reader text box.</p>
+        <p>Student Reader may access text from the currently open Google Doc only when a user requests it. Read From Cursor retrieves the current paragraph containing the cursor, while Entire Document retrieves the document body. Users may also request selected text or the current paragraph.</p>
+        <p>Student Reader uses Google Apps Script DocumentApp APIs to return the requested text to the active Sidebar or Reader Workspace during the user's Google session, solely to display and read that text aloud.</p>
 
         <h2>Information We Do Not Collect</h2>
-        <p>In this MVP, Student Reader does not collect, store, sell, or transmit student document text to DonatiTech servers or third-party servers.</p>
+        <p>Student Reader does not permanently store, sell, or transmit Google Docs document content to DonatiTech servers or third-party servers. Document text is accessed only during the active reading session to provide the requested read-aloud and accessibility features.</p>
         <ul>
           <li>No external text-to-speech services</li>
           <li>No OpenAI services</li>
@@ -49,13 +49,21 @@
           <li>No Firebase services</li>
           <li>No analytics trackers</li>
           <li>No advertising trackers</li>
+          <li>No telemetry</li>
         </ul>
 
         <h2>Text-to-Speech Processing</h2>
         <p>Speech is produced locally in the user's browser through the browser Speech Synthesis API. Available voices depend on the user's device, operating system, browser, and school-managed Chrome settings.</p>
 
         <h2>Data Storage</h2>
-        <p>The sidebar may store local preferences in the browser, such as selected language, selected voice, speed, and voices marked unavailable. These preferences are stored locally in the browser using localStorage and are not sent to DonatiTech.</p>
+        <p>The interface may store exactly five preferences in the browser: selected voice, reading speed, sentence highlighting, word highlighting, and reader font size. These preferences are stored locally using localStorage and are not sent to DonatiTech. Google Docs document text is not stored in localStorage.</p>
+
+        <h2>Data Retention and Deletion</h2>
+        <p>Student Reader retrieves Google Docs document text only when a user initiates a reading action. The document text is processed solely to provide the requested read-aloud and accessibility features during the active reading session.</p>
+        <p>Google Docs document text is available only in the active Sidebar or Reader Workspace during the user's Google session. It is not retained by DonatiTech.</p>
+        <p>DonatiTech does not permanently store Google Docs document content, does not maintain backups of document text, and does not retain copies of document content on DonatiTech servers.</p>
+        <p>Because Google user data accessed by Student Reader is retained only for the duration of the active reading session, DonatiTech does not permanently retain Google user data after the session ends. As a result, there is no Google user data stored by DonatiTech that requires subsequent deletion.</p>
+        <p>The five local browser preferences listed above are not transmitted to DonatiTech and may be removed at any time by clearing the browser's local storage.</p>
 
         <h2>Student Privacy</h2>
         <p>Student Reader is intended for educational use. Schools and teachers should review this policy, the requested Google OAuth scopes, and any district requirements before classroom deployment.</p>
@@ -71,6 +79,14 @@
       </article>
     </main>
 
-    <footer class="site-footer"><p>Copyright © 2026 DonatiTech</p><a href="/student-reader/">Student Reader</a></footer>
+    <footer class="site-footer">
+      <p>Copyright &copy; 2026 DonatiTech</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/support/">Support</a>
+        <a href="/draft-opt-out/">Draft Tester Opt-Out</a>
+      </nav>
+    </footer>
   </body>
 </html>

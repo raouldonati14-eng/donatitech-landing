@@ -36,17 +36,18 @@
         <h2>Purpose</h2>
         <p>Student Reader for Google Docs is an educational reading support add-on. It helps users read Google Docs aloud using available browser speech synthesis voices.</p>
 
-        <h2>Educational MVP</h2>
-        <p>Student Reader is currently an MVP intended for classroom testing and evaluation. Features may change as feedback is collected from teachers, students, and schools.</p>
+        <h2>Educational and Accessibility Use</h2>
+        <p>Student Reader v1.5.0 is a production add-on intended for educational reading support and accessibility.</p>
 
         <h2>Acceptable Use</h2>
         <p>Users should use Student Reader for lawful educational, accessibility, and productivity purposes. Users are responsible for making sure they have permission to access and read the documents they use with the add-on.</p>
 
         <h2>No External Text Processing</h2>
-        <p>This MVP does not send Google Docs text to external speech, AI, analytics, or storage servers operated by DonatiTech. Speech is generated locally in the browser through the browser Speech Synthesis API.</p>
+        <p>Student Reader accesses only requested text from the current Google Doc and returns it to the active interface during the user's Google session. It does not send document text to external speech, AI, analytics, advertising, telemetry, or storage services operated by DonatiTech. Speech is generated locally through the browser Speech Synthesis API.</p>
 
         <h2>No Guarantee of Availability</h2>
         <p>Voice availability, speech quality, and sidebar behavior depend on the user's browser, device, operating system, Google Workspace account, and school-managed settings. DonatiTech does not guarantee that every voice or feature will work on every device.</p>
+        <p>Read From Cursor reads the current paragraph containing the cursor, and Entire Document reads the document body. Student Reader does not translate text or guarantee that any particular voice will be available.</p>
 
         <h2>Classroom and Accessibility Review</h2>
         <p>Teachers, schools, and districts should review Student Reader before student use to confirm that it meets instructional, accessibility, privacy, and technology requirements.</p>
@@ -62,6 +63,14 @@
       </article>
     </main>
 
-    <footer class="site-footer"><p>Copyright © 2026 DonatiTech</p><a href="/student-reader/">Student Reader</a></footer>
+    <footer class="site-footer">
+      <p>Copyright &copy; 2026 DonatiTech</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/support/">Support</a>
+        <a href="/draft-opt-out/">Draft Tester Opt-Out</a>
+      </nav>
+    </footer>
   </body>
 </html>
