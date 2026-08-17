@@ -6,10 +6,10 @@
     <meta name="theme-color" content="#0f766e" />
     <meta
       name="description"
-      content="Student Reader for Google Docs reads Google Docs aloud with local browser voices for classroom reading support."
+      content="Student Reader v1.6 for Google Docs reads text aloud, supports focused follow-along reading, and offers optional English-to-Spanish translation."
     />
     <meta property="og:title" content="Student Reader for Google Docs | DonatiTech" />
-    <meta property="og:description" content="Read Google Docs aloud with local browser voices for classroom reading support." />
+    <meta property="og:description" content="Read aloud, follow along, adjust the reading display, save your place, and optionally translate English text into Spanish." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://donatitech.org/student-reader" />
     <title>Student Reader for Google Docs | DonatiTech</title>
@@ -35,12 +35,12 @@
     <main>
       <section class="page-hero product-page-hero" aria-labelledby="student-reader-title">
         <div class="page-hero-inner">
-          <p class="eyebrow">Google Docs reading support</p>
-          <h1 id="student-reader-title">Student Reader for Google Docs</h1>
-          <p class="tagline">Read Google Docs aloud with local browser voices.</p>
+          <p class="eyebrow">Google Docs™ reading support</p>
+          <h1 id="student-reader-title">Student Reader for Google Docs™</h1>
+          <p class="tagline">Read aloud, follow along, and personalize the reading view.</p>
           <p class="hero-description">
-            Student Reader v1.5.0 is a production reading-support add-on for students, teachers,
-            accessibility, and literacy support.
+            Student Reader v1.6 is a reading-support add-on for students, teachers, accessibility,
+            and literacy support, with optional English-to-Spanish translation and Spanish read-aloud.
           </p>
           <div class="hero-actions">
             <a class="button primary" href="mailto:support@donatitech.org">Contact Support</a>
@@ -52,7 +52,7 @@
       <section class="section content-section" aria-labelledby="features-title">
         <div class="section-heading">
           <p class="eyebrow">Features</p>
-          <h2 id="features-title">Reading tools for classroom Google Docs.</h2>
+          <h2 id="features-title">Reading tools for classroom Google Docs™.</h2>
           <p>
             Student Reader helps students listen to text directly inside Google Docs. Speech is
             produced with the browser's built-in speech synthesis voices on the student's device.
@@ -60,20 +60,28 @@
         </div>
         <div class="info-grid">
           <article class="info-card">
-            <h3>Flexible reading</h3>
-            <p>Read selected text, the current paragraph containing the cursor, or the document body.</p>
+            <h3>Read aloud and follow along</h3>
+            <p>Read the entire document, selected text, the current paragraph, or from the cursor. Pause, resume, stop, or replay a sentence while sentence highlighting—and word highlighting when supported by the browser voice—helps readers follow along.</p>
           </article>
           <article class="info-card">
-            <h3>Voice controls</h3>
-            <p>Refresh available voices, choose and test a voice, and adjust reading speed.</p>
+            <h3>Reading Focus and display</h3>
+            <p>Use Current Line or the Reading Ruler, then adjust text size, font, letter and word spacing, line spacing, background, and Reading Workspace width.</p>
           </article>
           <article class="info-card">
-            <h3>Playback and highlighting</h3>
-            <p>Read, pause, resume, replay, or stop, with sentence highlighting and optional word highlighting.</p>
+            <h3>Word Support</h3>
+            <p>Select a word with a mouse or keyboard and hear it pronounced in English or Spanish using an available browser or system voice.</p>
           </article>
           <article class="info-card">
-            <h3>Reader workspace</h3>
-            <p>Preview reader text, adjust its font size, and open the larger Reader Workspace.</p>
+            <h3>Save your place</h3>
+            <p>In Original English reading, save a reading position, resume later in the same browser, and manage up to five bookmarks with Go to Bookmark and Read From Here.</p>
+          </article>
+          <article class="info-card">
+            <h3>Reading Check-In</h3>
+            <p>Pause to reflect on the main idea, a key detail, a confusing part, or a personal connection. Prompts can be read aloud; responses remain only in the open Student Reader session and are not graded.</p>
+          </article>
+          <article class="info-card">
+            <h3>Optional Spanish support</h3>
+            <p>Choose Spanish to translate the loaded English reading text, use a Spanish interface and Reading Check-In prompts, follow the translated preview, and listen with an available Spanish browser or system voice.</p>
           </article>
         </div>
       </section>
@@ -81,7 +89,7 @@
       <section class="section content-section split-section" aria-labelledby="privacy-title">
         <div>
           <p class="eyebrow">Privacy</p>
-          <h2 id="privacy-title">Local speech, no external text processing.</h2>
+          <h2 id="privacy-title">Clear controls and limited data use.</h2>
         </div>
         <div class="content-card">
           <p>
@@ -89,12 +97,14 @@
             Workspace. Available voices come from the browser and operating system.
           </p>
           <p>
-            The add-on remembers five local preferences: voice, speed, sentence highlighting, word
-            highlighting, and reader font size. Document text is not saved as a preference.
+            The add-on stores reading preferences and limited reading-position or bookmark metadata
+            locally in the browser. Document text, translated text, and Check-In responses are not stored there.
           </p>
           <p>
-            Speech is produced locally with browser speech synthesis. Student Reader does not use AI,
-            external AI services, analytics, advertising, or telemetry.
+            Speech uses browser or system speech synthesis. Optional Spanish translation begins only
+            when Spanish is selected and processes the loaded English text with Google's Apps Script
+            Language service. Translation does not change the Google Doc or create translation history.
+            Student Reader does not use AI comprehension, analytics, advertising, or telemetry.
           </p>
           <div class="hero-actions compact-actions">
             <a class="button secondary" href="/privacy/">Privacy Policy</a>
@@ -112,6 +122,7 @@
         <a href="/support/">Support</a>
         <a href="/draft-opt-out/">Draft Tester Opt-Out</a>
       </nav>
+      <p>Google Docs™ is a trademark of Google LLC.</p>
     </footer>
   </body>
 </html>

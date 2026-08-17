@@ -27,21 +27,21 @@
 
     <main class="policy-page">
       <article class="policy-card">
-        <p class="eyebrow">Student Reader for Google Docs</p>
+        <p class="eyebrow">Student Reader for Google Docs™</p>
         <h1>Privacy Policy</h1>
-        <p><strong>Effective date:</strong> June 26, 2026</p>
-        <p>Student Reader for Google Docs is provided by DonatiTech.</p>
+        <p><strong>Effective date:</strong> August 16, 2026</p>
+        <p>Student Reader for Google Docs™ is provided by DonatiTech.</p>
         <p>Website: <a href="https://donatitech.org">https://donatitech.org</a><br />Support: <a href="mailto:support@donatitech.org">support@donatitech.org</a><br />Privacy contact: <a href="mailto:privacy@donatitech.org">privacy@donatitech.org</a></p>
 
         <h2>Overview</h2>
-        <p>Student Reader for Google Docs is designed to help students read Google Docs aloud using local browser speech synthesis. The add-on is built for classroom reading support, accessibility, and student literacy.</p>
+        <p>Student Reader for Google Docs™ is designed to help students read Google Docs aloud using browser or system speech synthesis. The add-on provides reading, follow-along, display, word-pronunciation, reading-position, reflection, and optional English-to-Spanish translation supports.</p>
 
         <h2>Information the Add-on Accesses</h2>
-        <p>Student Reader may access text from the currently open Google Doc only when a user requests it. Read From Cursor retrieves the current paragraph containing the cursor, while Entire Document retrieves the document body. Users may also request selected text or the current paragraph.</p>
-        <p>Student Reader uses Google Apps Script DocumentApp APIs to return the requested text to the active Sidebar or Reader Workspace during the user's Google session, solely to display and read that text aloud.</p>
+        <p>Student Reader accesses text from the currently open Google Doc only when a user invokes a reading function. A user may request the entire document, selected text, the current paragraph, or text from the cursor. The add-on uses the current-document authorization model; it is not authorized to browse unrelated Google Drive files.</p>
+        <p>Student Reader uses Google Apps Script DocumentApp APIs to return the requested text to the active Sidebar or Reading Workspace during the user's Google session. The text is used to display the Reading Preview, provide requested reading supports, and, only when Spanish is intentionally selected, request a Spanish translation.</p>
 
         <h2>Information We Do Not Collect</h2>
-        <p>Student Reader does not permanently store, sell, or transmit Google Docs document content to DonatiTech servers or third-party servers. Document text is accessed only during the active reading session to provide the requested read-aloud and accessibility features.</p>
+        <p>Student Reader does not sell Google Docs content or permanently store it on DonatiTech servers. Document content is used during the active Student Reader session to provide the features the user requests. When optional Spanish translation is used, the English text being translated is processed through Google's Apps Script Language service as described below.</p>
         <ul>
           <li>No external text-to-speech services</li>
           <li>No OpenAI services</li>
@@ -53,17 +53,30 @@
         </ul>
 
         <h2>Text-to-Speech Processing</h2>
-        <p>Speech is produced locally in the user's browser through the browser Speech Synthesis API. Available voices depend on the user's device, operating system, browser, and school-managed Chrome settings.</p>
+        <p>Speech is produced through the browser Speech Synthesis API using voices exposed by the browser or operating system. Available voices and speech behavior depend on the user's device, operating system, browser, browser profile, and school-managed settings. Student Reader does not operate an external text-to-speech service, record audio, or upload audio.</p>
+
+        <h2>Optional Spanish Translation</h2>
+        <p>Original English is the default. Translation begins only when the user intentionally selects Spanish after loading English text. Student Reader sends the English text being translated through its Google Apps Script function, where Google's Apps Script Language service processes bounded portions of the text and returns a Spanish translation to the active Student Reader session.</p>
+        <p>The translated result is displayed in the Reading Preview and may be spoken with an available Spanish browser or system voice. Translation does not alter the original Google Doc. Student Reader does not save translated text in localStorage, maintain translation history, use a third-party translation provider operated by DonatiTech, or use an external translation API key.</p>
+        <p>Google services are governed by Google's applicable terms and privacy policies. DonatiTech does not make claims about Google's internal processing or retention beyond the behavior described in Google's own policies.</p>
 
         <h2>Data Storage</h2>
-        <p>The interface may store exactly five preferences in the browser: selected voice, reading speed, sentence highlighting, word highlighting, and reader font size. These preferences are stored locally using localStorage and are not sent to DonatiTech. Google Docs document text is not stored in localStorage.</p>
+        <p>Student Reader uses local browser storage for preferences such as selected voice, reading speed, sentence and word highlighting, preview text size, Reading Focus, Reading Display settings, and Reading Workspace width. These preferences are stored in the user's browser profile and are not sent to DonatiTech.</p>
+        <p>For Original English reading, Student Reader may also store limited reading-position and bookmark metadata under a key associated with a hashed document identifier. This metadata includes position or sentence-index information and bookmark labels; it does not include document text. The hash is used to associate local metadata with a document and should not be understood as a guarantee of anonymity.</p>
+        <p>Document text, Spanish translated text, translation history, and Reading Check-In responses are not stored in localStorage. Browser-local preferences and bookmark metadata may differ across computers, browsers, or browser profiles and may be removed by clearing the site's local browser storage.</p>
+
+        <h2>Reading Check-In Responses</h2>
+        <p>Reading Check-In provides reflection prompts and a response field. A response remains only in the currently open Student Reader interface and is cleared when that interface closes. Responses are not saved in localStorage, written to the Google Doc or Google Drive, attached to bookmarks, sent to Google's Apps Script Language service, transmitted to DonatiTech, graded, evaluated by AI, or stored in a database.</p>
 
         <h2>Data Retention and Deletion</h2>
         <p>Student Reader retrieves Google Docs document text only when a user initiates a reading action. The document text is processed solely to provide the requested read-aloud and accessibility features during the active reading session.</p>
-        <p>Google Docs document text is available only in the active Sidebar or Reader Workspace during the user's Google session. It is not retained by DonatiTech.</p>
+        <p>Google Docs document text and any Spanish translation are available only in the active Sidebar or Reading Workspace during the user's Google session. They are not retained by DonatiTech.</p>
         <p>DonatiTech does not permanently store Google Docs document content, does not maintain backups of document text, and does not retain copies of document content on DonatiTech servers.</p>
         <p>Because Google user data accessed by Student Reader is retained only for the duration of the active reading session, DonatiTech does not permanently retain Google user data after the session ends. As a result, there is no Google user data stored by DonatiTech that requires subsequent deletion.</p>
-        <p>The five local browser preferences listed above are not transmitted to DonatiTech and may be removed at any time by clearing the browser's local storage.</p>
+        <p>The local preferences and reading-position or bookmark metadata described above are not transmitted to DonatiTech and may be removed by clearing the site's local browser storage.</p>
+
+        <h2>Analytics, Advertising, and the DonatiTech Website</h2>
+        <p>The Student Reader add-on does not include analytics, advertising, telemetry, or tracking integrations. This statement describes the Student Reader application. General visits to DonatiTech website pages may also be subject to infrastructure-level processing by the website hosting and network providers under their applicable policies.</p>
 
         <h2>Student Privacy</h2>
         <p>Student Reader is intended for educational use. Schools and teachers should review this policy, the requested Google OAuth scopes, and any district requirements before classroom deployment.</p>
@@ -76,6 +89,7 @@
 
         <h2>Contact</h2>
         <p>Privacy questions can be sent to <a href="mailto:privacy@donatitech.org">privacy@donatitech.org</a>.</p>
+        <p>Google Docs™ is a trademark of Google LLC.</p>
       </article>
     </main>
 

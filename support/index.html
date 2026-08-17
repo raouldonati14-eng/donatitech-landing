@@ -27,9 +27,9 @@
 
     <main class="policy-page">
       <article class="policy-card">
-        <p class="eyebrow">Student Reader for Google Docs</p>
+        <p class="eyebrow">Student Reader for Google Docs™</p>
         <h1>Support and Help</h1>
-        <p>Student Reader for Google Docs is a DonatiTech reading support add-on that reads Google Docs aloud using local browser voices.</p>
+        <p>Student Reader for Google Docs™ is a DonatiTech reading-support add-on that reads Google Docs aloud using browser or system voices and offers optional English-to-Spanish translation.</p>
         <p>Support email: <a href="mailto:support@donatitech.org">support@donatitech.org</a><br />Website: <a href="https://donatitech.org">https://donatitech.org</a></p>
 
         <h2>Getting Started</h2>
@@ -40,8 +40,8 @@
           <li>Choose a source: selected text, current paragraph, Read From Cursor, or Entire Document.</li>
           <li>Load the source into the reader text area.</li>
           <li>Refresh the voice list if needed, then choose and test an available voice.</li>
-          <li>Set the reading speed, sentence highlighting, optional word highlighting, and reader font size.</li>
-          <li>Choose Read Aloud.</li>
+          <li>Set the reading speed, highlighting, Reading Focus, and Reading Display options as needed.</li>
+          <li>Choose Read.</li>
           <li>Use Pause, Resume, Replay, or Stop as needed.</li>
           <li>Preview the reader text or open the Reader Workspace for a larger reading view.</li>
         </ol>
@@ -51,10 +51,21 @@
         <p>If the expected voice does not appear, refresh the voice list, reopen the sidebar, reload the Google Doc, check browser audio, or try another installed voice.</p>
 
         <h2>Reading Sources</h2>
-        <p>Read From Cursor reads the current paragraph containing the cursor. Entire Document reads the document body. Student Reader reads document text but does not edit the source document.</p>
+        <p>Student Reader can read the entire document, selected text, the current paragraph, or from the cursor. Student Reader reads document text but does not edit the source document.</p>
+
+        <h2>Spanish Translation and Speech</h2>
+        <p>Original English is the default. To translate loaded English reading text, intentionally select Spanish under Translate &amp; Read. Translation may take a moment for longer text and depends on network and Google service availability. It does not change the original Google Doc or create translation history.</p>
+        <p>Spanish read-aloud requires a Spanish voice exposed by the browser or operating system. Student Reader does not silently substitute an English voice when a Spanish voice is unavailable. If expected voices are missing, choose Refresh Voices, reopen Student Reader, or review the device's installed speech voices.</p>
+
+        <h2>Reading Position and Bookmarks</h2>
+        <p>Save Position, Resume Reading, and bookmarks are available for Original English reading. These controls are intentionally disabled in Spanish mode so English bookmark indexes are not applied to translated text.</p>
+        <p>Preferences and position or bookmark metadata are stored in the current browser profile. They may be different or unavailable on another computer, browser, or profile, and they may be removed when local browser storage is cleared.</p>
+
+        <h2>Reading Check-In</h2>
+        <p>Reading Check-In offers Main Idea, Key Detail, Confusing Part, and My Connection prompts. Responses are not graded or evaluated by AI. They remain only in the open Student Reader interface and are cleared when it closes.</p>
 
         <h2>Privacy</h2>
-        <p>Student Reader does not send document text to DonatiTech servers or external text-to-speech services. Speech is generated locally in the browser. The add-on does not use AI, translation services, analytics, advertising, or telemetry.</p>
+        <p>Student Reader does not send document text to DonatiTech servers or external text-to-speech services. Speech uses browser or system voices. Optional Spanish translation processes the English text being translated using Google's Apps Script Language service. The add-on does not use AI comprehension, analytics, advertising, or telemetry.</p>
 
         <h2>Troubleshooting</h2>
         <h3>I do not hear audio</h3>
@@ -77,8 +88,15 @@
         <h3>An expected voice is missing</h3>
         <p>Voice availability depends on the device and browser profile. Student Reader can only list voices exposed by the browser and operating system.</p>
 
+        <h3>Spanish translation does not start</h3>
+        <p>Load English text first, then intentionally select Spanish. For longer text, wait for translation to finish. If it fails, check connectivity, switch back to Original English, and try again.</p>
+
+        <h3>Spanish text appears, but it is not spoken</h3>
+        <p>Choose Refresh Voices and select a voice labeled with a Spanish locale such as <code>es</code>. If none is available, install or enable a Spanish voice in the browser or operating system.</p>
+
         <h2>Contact Support</h2>
         <p>For help, email <a href="mailto:support@donatitech.org">support@donatitech.org</a>.</p>
+        <p>Google Docs™ is a trademark of Google LLC.</p>
       </article>
     </main>
 
